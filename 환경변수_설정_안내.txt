@@ -1,0 +1,45 @@
+========================================
+환경 변수 설정 안내
+========================================
+
+백엔드 서버를 실행하려면 backend 폴더에 .env 파일이 필요합니다.
+
+다음 내용으로 backend/.env 파일을 생성하세요:
+
+----------------------------------------
+NODE_ENV=development
+
+JWT_SECRET=safetag_jwt_secret_key_2025_development_minimum_32_chars
+
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=safetag_db
+DB_PORT=3306
+
+PORT=3000
+CORS_ORIGIN=http://localhost:3000
+LOG_LEVEL=debug
+----------------------------------------
+
+파일 생성 방법:
+1. backend 폴더로 이동
+2. 새 파일 생성: .env
+3. 위 내용 복사하여 붙여넣기
+4. 저장
+
+또는 PowerShell에서:
+cd backend
+@"
+NODE_ENV=development
+JWT_SECRET=safetag_jwt_secret_key_2025_development_minimum_32_chars
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=
+DB_NAME=safetag_db
+DB_PORT=3306
+PORT=3000
+CORS_ORIGIN=http://localhost:3000
+LOG_LEVEL=debug
+"@ | Out-File -FilePath ".env" -Encoding UTF8
+
